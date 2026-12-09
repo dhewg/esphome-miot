@@ -33,6 +33,7 @@ Mi Smart Standing Fan 2 | dmaker.fan.p18 |  | [dmaker.fan.p18](config/dmaker.fan
 Mi Smart Standing Fan 2 Lite | dmaker.fan.1c | [link](../../wiki/Smart-Standing-Fan-2-Lite) | [dmaker.fan.1c](config/dmaker.fan.1c.yaml) | [link](https://home.miot-spec.com/spec/dmaker.fan.1c)
 Mi Smart Standing Fan 2 Pro | dmaker.fan.p33 |  | [dmaker.fan.p33](config/dmaker.fan.p33.yaml) | [link](https://home.miot-spec.com/spec/dmaker.fan.p33)
 Xiaomi Smart Pet Food Feeder | mmgg.feeder.fi1 | [link](../../wiki/Xiaomi-Smart-Pet-Food-Feeder) | [mmgg.feeder.fi1](config/mmgg.feeder.fi1.yaml) | [link](https://home.miot-spec.com/spec/mmgg.feeder.fi1)
+Mi Smart Air Fryer (3.5L) | careli.fryer.maf02 | [link](../../wiki/Mi-Smart-Air-Fryer-(3.5L)) | [careli.fryer.maf02](config/careli.fryer.maf02.yaml) | [link](https://home.miot-spec.com/en/p/careli.fryer.maf02)
 
 Some of the devices have more than one model (like Mi Air Purifier 3C). If their MIoT specifications are compatible, the ESPHome config will be usable with all of them.
 
